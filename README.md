@@ -2,7 +2,7 @@
 
 A Windows app by **Tech Random** for saving videos, MP3 audio and thumbnails from YouTube, TikTok, Facebook, Instagram and X.
 
-[Windows releases](https://github.com/sannarunreasey/quasar-releases/releases) · [Tech Random on Telegram](https://t.me/techrandomkh)
+[Download Windows x64 installer](https://github.com/sannarunreasey/quasar-releases/releases/download/v2.2.0/QuasarVideoDownloader-2.2.0-win-x64.msi) · [Windows releases](https://github.com/sannarunreasey/quasar-releases/releases) · [Tech Random on Telegram](https://t.me/techrandomkh)
 
 ## Save your first video
 
@@ -42,9 +42,13 @@ While a download runs, paste another link, choose its quality and folder, then s
 
 ## Install or update
 
-When a Windows build is available, download the **Windows x64 ZIP** from [Releases](https://github.com/sannarunreasey/quasar-releases/releases). Extract the entire ZIP and keep the `tools` folder beside `QuasarVideoDownloader.exe`. Run the executable to start.
+1. [Download Quasar 2.2.0 for Windows x64](https://github.com/sannarunreasey/quasar-releases/releases/download/v2.2.0/QuasarVideoDownloader-2.2.0-win-x64.msi) and close any running copy of Quasar.
+2. Run the MSI. It installs Quasar, yt-dlp, FFmpeg and Deno for your Windows account.
+3. Open **Quasar Video Downloader** from the Start menu.
 
-Quasar checks for new stable releases at startup. You can also select **Settings → About & updates → Check for updates**. Follow the release link, download the new ZIP and close Quasar before replacing the old version.
+The installer is unsigned, so Windows may show an unknown-publisher warning. A [SHA-256 checksum](https://github.com/sannarunreasey/quasar-releases/releases/download/v2.2.0/QuasarVideoDownloader-2.2.0-win-x64.msi.sha256) is available for file verification.
+
+Quasar checks for stable releases at startup. You can also open **Settings → About & updates → Check for updates**. To upgrade, close Quasar and run the latest MSI.
 
 This repository hosts release information and downloads. GitHub’s automatically generated source archives do not contain the Windows application.
 
