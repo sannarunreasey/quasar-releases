@@ -2,7 +2,7 @@
 
 A Windows app by **Tech Random** for saving videos, MP3 audio and thumbnails from YouTube, TikTok, Facebook, Instagram and X.
 
-[Download Windows x64 installer](https://github.com/sannarunreasey/quasar-releases/releases/download/v2.2.0/QuasarVideoDownloader-2.2.0-win-x64.msi) · [Windows releases](https://github.com/sannarunreasey/quasar-releases/releases) · [Tech Random on Telegram](https://t.me/techrandomkh)
+[Download Windows x64 installer](https://quasar-updates.sarunreasey.workers.dev/download) · [Windows releases](https://github.com/sannarunreasey/quasar-releases/releases) · [Tech Random on Telegram](https://t.me/techrandomkh)
 
 ## Save your first video
 
@@ -42,14 +42,14 @@ While a download runs, paste another link, choose its quality and folder, then s
 
 ## Install or update
 
-1. [Download Quasar 2.2.0 for Windows x64](https://github.com/sannarunreasey/quasar-releases/releases/download/v2.2.0/QuasarVideoDownloader-2.2.0-win-x64.msi) and close any running copy of Quasar.
+1. [Download the latest Windows x64 MSI](https://quasar-updates.sarunreasey.workers.dev/download) and close any running copy of Quasar.
 2. Run the MSI. It installs Quasar, yt-dlp, FFmpeg and Deno for your Windows account.
 3. Open **Quasar Video Downloader** from the Start menu.
 
-The installer is unsigned, so Windows may show an unknown-publisher warning. A [SHA-256 checksum](https://github.com/sannarunreasey/quasar-releases/releases/download/v2.2.0/QuasarVideoDownloader-2.2.0-win-x64.msi.sha256) is available for file verification.
+The installer is unsigned, so Windows may show an unknown-publisher warning.
 
-Quasar checks for stable releases at startup. You can also open **Settings → About & updates → Check for updates**. To upgrade, close Quasar and run the latest MSI.
+Quasar 2.3.0 and later check Cloudflare at startup. You can also open **Settings → About & updates → Check for updates**. Select **Download and install** to verify the MSI and open Windows Installer.
 
-This repository hosts release information and downloads. GitHub’s automatically generated source archives do not contain the Windows application.
+This repository hosts release notes. Cloudflare serves the current Windows installer.
 
 Only download content you own or have permission to save.
